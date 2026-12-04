@@ -46,7 +46,7 @@ Vite, TypeScript and WebGL, with optional stereo and motion-tracking view modes.
 
 ## Live Experience
 
-[Visit Experience](https://3-dworld-zyberlane.vercel.app)
+[Visit Experience](https://zyberlane-atlas.vercel.app)
 
 Immersive features depend on browser and device support.
 
